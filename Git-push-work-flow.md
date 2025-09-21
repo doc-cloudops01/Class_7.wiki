@@ -46,4 +46,55 @@ Step 6: Link your local repo to GitHub
 * Copy the repository URL from GitHub: either HTTPS or SSH.
 
 HTTPS example:
-```git remote add origin https://github.com/username/repo-name.git
+```
+git remote add origin https://github.com/username/repo-name.git
+```
+
+SSH example:
+```
+git remote add origin git@github.com:username/repo-name.git
+```
+Verify the remote:
+```
+git remote -v
+```
+Output should show your GitHub URL.
+
+Step 7: Push your commit to GitHub
+```
+git branch -M main   # Rename default branch to 'main' if needed
+git push -u origin main
+```
+Step 8: Confirm
+* Go to your GitHub repository in a browser.
+
+* You should see example.txt there with your commit message.
+
+Workflow summary:
+
+```
+cd /path/to/project
+git init
+git add example.txt
+git commit -m "Initial commit"
+git remote add origin <GitHub-URL>
+git branch -M main
+git push -u origin main
+```
+
+Tips for your workflow:
+
+1.Always check the status before committing:
+```
+git status
+```
+2. Use git log to see commit history:
+```
+git log --oneline
+```
+3. After initial push, you can just do:
+```
+git add .
+git commit -m "Update message"
+git push
+```
