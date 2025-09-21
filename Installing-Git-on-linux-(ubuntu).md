@@ -29,7 +29,7 @@ Step 4: Configure Git (important!)
 
 Set your identity for commits:
 ```
-git config --global user.name "Your Name"
+git config --global user.name "Your username"
 git config --global user.email "you@example.com"
 ```
 
