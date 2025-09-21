@@ -55,3 +55,29 @@ Double-click the downloaded ***.exe*** file and go through the setup wizard. Her
 > * > Enable file system caching and Git credential manager (recommended).
 
 > * > Click ***Next***, then Install.
+
+
+Step 3: Verify Installation
+1. Open Git Bash
+2. Run:
+
+```
+git --version
+
+```
+
+You should see something like:
+
+```
+git version 2.xx.x.windows.x
+```
+
+Step 4: Configure Git for GitHub
+Set your identity (name and email) for commits:
+
+```
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+If all is done correctly you have successfully installed git. 
