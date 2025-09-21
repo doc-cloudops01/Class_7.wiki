@@ -76,7 +76,7 @@ Step 4: Configure Git for GitHub
 Set your identity (name and email) for commits:
 
 ```
-git config --global user.name "Your Name"
+git config --global user.name "Your username"
 git config --global user.email "you@example.com"
 ```
 
