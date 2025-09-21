@@ -1,0 +1,1 @@
+This section is to help those install git on their system. This will be a necessary tool for doing homework and projects. 
