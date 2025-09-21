@@ -1,12 +1,12 @@
 This is a  step-by-step guide for the initial Git workflow to push a file to a GitHub repository from the command line.
 
-Step 1: Open your terminal
+**Step 1**: Open your terminal
 
 * Windows: Git Bash
 
 * Linux/macOS: Terminal
 
-Step 2: Navigate to your project folder
+**Step 2**: Navigate to your project folder
 ```
 cd /path/to/your/project
 ```
@@ -16,13 +16,13 @@ If the folder doesn’t exist yet:
 mkdir my-project
 cd my-project
 ```
-Step 3: Initialize Git (if not already a repo)
+**Step 3**: Initialize Git (if not already a repo)
 ```
 git init
 ```
 * This creates a .git folder in your directory to track changes.
 
-Step 4: Add your file
+**Step 4**: Add your file
 
 * Create a file or use an existing one:
 ```
@@ -36,13 +36,13 @@ git add example.txt
 ```
 git add .
 ```
-Step 5: Commit your changes
+**Step 5**: Commit your changes
 ```
 git commit -m "Initial commit"
 ```
 * -m lets you write a commit message in quotes.
 
-Step 6: Link your local repo to GitHub
+**Step 6**: Link your local repo to GitHub
 * Copy the repository URL from GitHub: either HTTPS or SSH.
 
 HTTPS example:
@@ -60,12 +60,12 @@ git remote -v
 ```
 Output should show your GitHub URL.
 
-Step 7: Push your commit to GitHub
+**Step 7**: Push your commit to GitHub
 ```
 git branch -M main   # Rename default branch to 'main' if needed
 git push -u origin main
 ```
-Step 8: Confirm
+**Step 8**: Confirm
 * Go to your GitHub repository in a browser.
 
 * You should see example.txt there with your commit message.
@@ -82,7 +82,7 @@ git branch -M main
 git push -u origin main
 ```
 
-Tips for your workflow:
+**Tips for your workflow**:
 
 1.Always check the status before committing:
 ```
