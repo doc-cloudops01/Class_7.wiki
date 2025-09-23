@@ -1,5 +1,6 @@
 This section is to help those install git on their system. This will be a necessary tool for doing homework and projects.
-If you have gitbash installed on your system, you can skip these steps and go to the linux install [here](https://github.com/doc-cloudops01/Class_7/wiki/Installing-Git-on-linux-(ubuntu)).
+>[!NOTE]
+>If you have gitbash installed on your system, you can skip these steps and go to the linux install [here](https://github.com/doc-cloudops01/Class_7/wiki/Installing-Git-on-linux-(ubuntu)).
 
 
 Step 1: Download Git for Windows
