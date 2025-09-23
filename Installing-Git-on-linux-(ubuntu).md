@@ -1,6 +1,7 @@
 This section is to help those install git on their system. This will be a necessary tool for doing homework and projects. 
-* To install git on your system you need to bring up a command prompt/terminal. 
-* Once this is done you need to type in these commands:
+>[!NOTE] 
+> To install git on your system you need to bring up a command prompt/terminal. 
+> Once this is done you need to type in these commands:
 
 
 
