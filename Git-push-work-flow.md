@@ -70,6 +70,7 @@ git push -u origin main
 
 * You should see example.txt there with your commit message.
 
+
 **Workflow summary**:
 
 ```
@@ -81,8 +82,8 @@ git remote add origin <GitHub-URL>
 git branch -M main
 git push -u origin main
 ```
-
-**Tips for your workflow**:
+>[!TIP]
+>Tips for your workflow:
 
 1.Always check the status before committing:
 ```
