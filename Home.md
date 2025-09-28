@@ -1,2 +1,4 @@
 # Welcome to the Class_7 Wiki!
-<img width="1191" height="670" alt="image" src="https://github.com/user-attachments/assets/139ff695-1878-4052-933a-e22b7a229126" />
+<p align="center">
+<img width="828" height="880" alt="image" src="https://github.com/user-attachments/assets/a7769fa0-3f53-4856-8cea-ddea6d6b054f" />
+</p>
